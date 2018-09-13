@@ -48,6 +48,7 @@ https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%201/sourc
 https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%201/source/validations.js
 by here our home page ends.
 
+## 
 when enters into clothing-->men, then the page goes to the men.html . here it displays men's shirts images and their product details such as actual and discounted prices . when you place your courser on the shirt images you will get a button called add to cart. this is the code and resultant output.
 https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%201/source/men.html
 https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%201/output/8%20mens%20page.png
@@ -62,7 +63,7 @@ https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%201/outpu
  add to cart buttons, previous orders and order conformation process is same for every product.
 
 
-the other products information
+### the other products information
 women page and images are also done by the same process as above men's, This is the code for the women.html file and below is output
 https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%201/source/women.html
 https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%201/output/9%20womens%20page.png
