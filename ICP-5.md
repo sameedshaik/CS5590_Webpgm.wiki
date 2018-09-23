@@ -19,3 +19,4 @@ json body for the application
 Given the different input text and translated to the different languages
 The outputs of the translator application is here
 ![](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/ICP%205/language/documentation/output.png)
+![](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/ICP%205/language/documentation/output.png)
