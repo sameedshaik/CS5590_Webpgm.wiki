@@ -5,6 +5,8 @@
 
 
 Tic Tac Toe: there will be 2 players here, having X and Y as their represents respectively, they should make their represent(X or O) in 3 continuous boxes horizontally, vertically or diagonally.
+
+
 Home page for tic tac toe.Click on the game,Players will switch turn between users and marks the cell on the game. Click on the "New Game" will clear the game and restart the game. 
 ![output of the game](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/tic%20tac/documentation/game%20output.png?raw=true)
 
