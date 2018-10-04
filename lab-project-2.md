@@ -7,16 +7,19 @@
 Home page for tic tac toe.Click on the game,Players will switch turn between users and marks the cell on the game. Click on the "New Game" will clear the game and restart the game. 
 ![output of the game](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/tic%20tac/documentation/game%20output.png?raw=true)
 
-after someone win (X or O)
+if the game ends up in winning (X or O). Then the output will resemble like this.
 ![after winning](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/tic%20tac/documentation/after%20win.png)
-if its a tie game
+if its a tie game. the output is displayed like this
 ![tie game](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/tic%20tac/documentation/tie%20game.png)
 
+the main logic of the game is given below
+![main logic](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/tic%20tac/documentation/main%20logic.png)
+
 ## 2. Video Search(using YouTube API)1.
-At first create a youtube api key using your google account
+At first created a youtube api key using my google account. this API key is used in the code to get the search result from youtube. 
 ![api key ](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/youtube/documentation/1%20a%20youtube%20api%20key.png)
 
-
+I used http services in AngularJS to perform YouTube API call then use loop the result around with data-np-repeat. Each iteration of the loop will insert a iframe tag: 
 output view of the resultant youtube API
 ![youtube output](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/youtube/documentation/1%20youtube%20output.png)
 
@@ -29,3 +32,6 @@ output of the search list
 
 full video list of resultant search
 ![all resultant videos](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/youtube/documentation/3%20all%20the%20videos.png)
+
+this is the main part of code with API mentioned in it
+![](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/lab%20project%202/youtube/documentation/4%20youtube%20logic%20code.png)
