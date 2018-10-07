@@ -36,7 +36,7 @@ this is the collapsed output
 
 
 
-3)
+3) Drag n Drop
 ![drag n drop logic](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/ICP%207/documents/drag%20n%20drop%20logic.PNG)
 *To create a drag and drop first we have initialized a function initiate Drag in which we create two variables d and dom 
  node.
