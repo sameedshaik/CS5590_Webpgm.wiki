@@ -36,11 +36,12 @@ this is the collapsed output
 
 
 
+
+
 3) Drag n Drop
+*To create a drag and drop first we have initialized a function initiate Drag and passed the parameters d, domnode which is the parent node and target node.
 ![drag n drop logic](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/ICP%207/documents/drag%20n%20drop%20logic.PNG)
-*To create a drag and drop first we have initialized a function initiate Drag in which we create two variables d and dom 
- node.
-*If dragging node = d , then the ghost circle gets activated.
-*If it gets not equal to d then then ghost circle will be terminated.
+*If you drag the node to target node,then the ghost circle will be activated .
+*when u stop dragging then ghost circle will be terminated.
 ![dragging](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/ICP%207/documents/5%20dragging.png)
 ![dropping](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/ICP%207/documents/6%20dropping.png)
