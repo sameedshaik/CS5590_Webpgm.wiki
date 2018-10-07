@@ -11,7 +11,21 @@
 
 2)collapse: this is the main logic for collapse
  
-![COLLAPSE logic](https://github.com/naganidesh/CS5590_Webprogramming/raw/master/ICP7/DOCUMENTATION/2.PNG)
+ function collapse(d) {
+        if (d.children) {
+            d._children = d.children;
+            d._children.forEach(collapse);
+            d.children = null;
+        }
+    }
+
+    function expand(d) {
+        if (d._children) {
+            d.children = d._children;
+            d.children.forEach(expand);
+            d._children = null;
+        }
+    }
 
 
 here, if the parent node is having child node, then this function will get activated and the nodes will be collapsed to the parent node.
