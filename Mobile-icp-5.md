@@ -4,18 +4,15 @@
 
 Added the functions like the update and delete for the employee and employer details
 
-1.)This is the main activity page which can redirect to the other pages like employer and employee![](https://github.com/tarunteja04/web-programming/raw/master/mobile%20icp%205/Documentation/sql%20lite/main%20activity%20page.JPG)
+1.)This is the main activity page which can redirect to the other pages like employer and employee![]![](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/mobile%20icp%205/SQLite/documentation/01%20main%20activity%20page)
 
 
 
 
 
 
-2.)This is the code for adding the employer details
-
-![](https://github.com/tarunteja04/web-programming/raw/master/mobile%20icp%205/Documentation/sql%20lite/employer%20code.JPG)
-
-This is the code adding the employee details
+2.)
+![](![](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/mobile%20icp%205/SQLite/documentation/03%20employee%20code.JPG))
 
 ![](https://github.com/tarunteja04/web-programming/raw/master/mobile%20icp%205/Documentation/sql%20lite/employee%20code.JPG)
 
@@ -26,8 +23,7 @@ This is the code adding the employee details
 
 3.)These are the XML pages that I have created
 
-![](https://github.com/tarunteja04/web-programming/raw/master/mobile%20icp%205/Documentation/sql%20lite/home%20xml%20page.JPG)
-
+![](https://github.com/sameedshaik/CS5590_Webpgm/blob/master/mobile%20icp%205/SQLite/documentation/04%20home%20xml%20page.JPG)
 
 
 
